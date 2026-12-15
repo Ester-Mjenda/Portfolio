@@ -1,0 +1,43 @@
+SETUP FORMSPREE
+
+#Formspree Account
+ 	https://formspree.io/
+ 	Click "Get Started" or "Create Project"
+#Sign up
+ 	Sign up using email account
+ 	Click "Create Project"
+ 	Insert Name of your project
+ 	Click "Create"
+
+#After signup take your form end point
+ 	click "New Form"
+ 	Add name of your form "Portfolio Contact"
+Then get https://formspree.io/f/xxxxxxxx
+
+#Use form end point on html form code
+ 	<form action="https://formspree.io/f/YOUR\_UNIQUE\_CODE" method="POST">
+
+Formsubmit
+ 	https://formsubmit.co/
+ 	login using email ccount
+ 	Click "Try it now"
+ 
+Then get https://formsubmit.co/xxxxxxxxxxx
+
+GOOGLE ANALYTICS
+https://analytics.google.com
+Sign in with Google account
+Create new property "Ester Mjenda Portfolio"
+Get Measurement ID: G-XXXXXXXXXX
+Add in your html code
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+    **window.dataLayer = window.dataLayer || \[];**
+
+    **function gtag(){dataLayer.push(arguments);}**
+
+    **gtag('js', new Date());**
+
+    **gtag('config', 'G-XXXXXXXXXX');**
+
+</script>
